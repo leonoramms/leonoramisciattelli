@@ -467,3 +467,23 @@ details p {
 
 }
 
+.button-white {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 13px 25px;
+    background: #FFFFFF;
+    color: #5A0505;
+    border: 1px solid #F1BBC9;
+    font-size: 13px;
+    letter-spacing: 0.075em;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.button-white:hover {
+    background: #F1BBC9;
+    color: #5A0505;
+}
+
